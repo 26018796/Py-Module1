@@ -13,18 +13,13 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 ```py
-# Program to check whether a number is even or odd
-
-num = int(input("Enter a number: "))
-
-if num % 2 == 0:
-    print("The number is Even")
+a=int(input())
+if(a%2==0):
+    print("EVEN")
 else:
-    print("The number is Odd")
+    print("ODD")
 ```
 ## Output
-<img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/8b860266-ebdc-4b3f-84c2-b0b52b1333be" />
-<img width="276" height="173" alt="image" src="https://github.com/user-attachments/assets/4303552e-c3e9-4cc2-8b00-ef8fb1a0fad6" />
-
+<img width="376" height="229" alt="Screenshot 2026-12-14 171241" src="https://github.com/user-attachments/assets/2e82da67-4170-43b8-8f43-d3b42b58305a" />
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
