@@ -21,7 +21,7 @@ print(float(x.real))
 print(float(x.imag))
 ```
 ## Output
-<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
+<img width="431" height="303" alt="Screenshot 2026-12-15 220818" src="https://github.com/user-attachments/assets/c7818d16-8662-4b23-82e9-52fe7155cdce" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
