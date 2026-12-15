@@ -14,7 +14,6 @@ men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
 ```
 ## Output
-<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
+<img width="327" height="191" alt="Screenshot 2026-12-15 220912" src="https://github.com/user-attachments/assets/65e98a7a-e17c-4b84-91c2-7364e4bee386" />
 
-## Result
 Successfully wrote a Python program to read a string from the user and then print it.
