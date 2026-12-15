@@ -24,9 +24,11 @@ print("a is",a)
 print("b is",b)
 print("c:",c)
 print("d:",d)
+
 ```
 ## Output
-<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+<img width="321" height="226" alt="Screenshot 2026-12-15 220138" src="https://github.com/user-attachments/assets/936f45ce-4486-4481-bddc-81293609c779" />
+
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
