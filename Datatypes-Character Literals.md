@@ -15,7 +15,8 @@ print(x)
 print(y)
 ```
 ## Output
-<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b27cd5-d615-4715-be2b-cc281b4bf945" />
+<img width="100" height="156" alt="Screenshot 2026-12-15 220542" src="https://github.com/user-attachments/assets/b97b43af-9a6e-428d-a37c-511d277ea759" />
+
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
